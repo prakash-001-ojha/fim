@@ -1,8 +1,7 @@
 __pycache__/
 *.pyc
-*.pyo
 *.db
 *.json
 venv/
 .env
-.DS_Store
+
